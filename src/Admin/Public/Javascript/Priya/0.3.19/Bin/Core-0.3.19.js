@@ -1942,6 +1942,7 @@ priya.exception_exclude = _('prototype').exception_exclude;
  */
 _('prototype').exception = function (data, except){
     let exception = priya.collection('debug.exception') ?? [];
+    console.log(exception);
     if(
         exception.length > 0 &&
         data &&
